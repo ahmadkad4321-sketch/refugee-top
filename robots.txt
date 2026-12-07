@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmadkad4321-sketch.github.io/refugee-top/sitemap.xml
