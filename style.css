@@ -194,3 +194,10 @@ html[dir="ltr"] .hero h1,html[dir="ltr"] .section-heading h2,html[dir="ltr"] .ab
 
 .language-note{margin:-8px 0 18px;color:var(--muted);font-size:12px}
 .article-card[hidden]{display:none!important}
+
+
+/* Store entry point */
+.guide-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.button-outline-dark{border:1px solid #b9d1ce;color:var(--navy);background:#fff}
+.button-outline-dark:hover{background:#edf7f3}
+@media(max-width:760px){.guide-actions{width:100%}.guide-actions .button{width:100%}}
