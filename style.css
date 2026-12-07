@@ -164,3 +164,8 @@ html[dir="ltr"] .hero h1,html[dir="ltr"] .section-heading h2,html[dir="ltr"] .ab
   *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
   .topic-card:hover,.article-card:hover,.button:hover{transform:none}
 }
+/* Article cover images */
+.article-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.article-art img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.article-card:hover .article-art img{transform:scale(1.045)}
+@media(max-width:980px) and (min-width:761px){.article-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
