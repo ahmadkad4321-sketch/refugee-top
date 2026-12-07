@@ -63,7 +63,7 @@ def local_target(value, current_file):
 
 def main():
     errors = []
-    pages = sorted(ROOT.glob("*.html"))
+    pages = sorted(p for p in ROOT.glob("*.html") if not p.name.startswith("google") and not re.fullmatch(r"[a-f0-9]{20,}\\.html", p.name))
     if not pages:
         errors.append("No HTML pages found.")
 
