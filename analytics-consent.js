@@ -73,6 +73,7 @@
     document.getElementById("rt-analytics-reject").addEventListener("click", function () {
       saveChoice("rejected");
       banner.remove();
+      disableAnalytics();
     });
   }
   function addSettingsButton() {
