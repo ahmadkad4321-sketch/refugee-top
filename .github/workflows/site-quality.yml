@@ -23,3 +23,5 @@ jobs:
           python-version: "3.x"
       - name: Run site checks
         run: python scripts/check_site.py
+      - name: Check JavaScript syntax
+        run: node --check analytics-consent.js
