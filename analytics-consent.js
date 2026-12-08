@@ -5,7 +5,12 @@
   const bannerId = "rt-analytics-consent";
   const settingsId = "rt-privacy-settings";
   function loadAnalytics() {
-    if (window.__refugeeTopAnalyticsLoaded) {\n      if (typeof window.gtag === "function") {\n        window.gtag("consent", "update", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });\n      }\n      return;\n    }
+    if (window.__refugeeTopAnalyticsLoaded) {
+      if (typeof window.gtag === "function") {
+        window.gtag("consent", "update", { analytics_storage: "granted", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
+      }
+      return;
+    }
     window.__refugeeTopAnalyticsLoaded = true;
     window.dataLayer = window.dataLayer || [];
     function gtag(){ window.dataLayer.push(arguments); }
