@@ -80,6 +80,12 @@ def main():
             errors.append(f"{page.name}: missing meta description.")
         if not parser.canonical:
             errors.append(f"{page.name}: missing canonical URL.")
+        consent_script_found = any(
+            urlparse(ref).path.rsplit("/", 1)[-1] == "analytics-consent.js"
+            for ref in parser.refs
+        )
+        if not consent_script_found:
+            errors.append(f"{page.name}: missing analytics-consent.js privacy control.")
         if parser.h1_count == 0:
             errors.append(f"{page.name}: missing H1 heading.")
         for ref in parser.refs:
