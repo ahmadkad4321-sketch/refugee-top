@@ -32,7 +32,7 @@
     script.src = "https://www.googletagmanager.com/gtag/js?id=" + measurementId;
     document.head.appendChild(script);
   }
-  function saveChoice(choice) {
+  function disableAnalytics() {\n    if (typeof window.gtag === "function") {\n      window.gtag("consent", "update", { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });\n    }\n    const names = document.cookie.split(";").map(function (item) { return item.trim().split("=")[0]; });\n    names.forEach(function (name) {\n      if (name === "_ga" || name.indexOf("_ga_") === 0) {\n        document.cookie = name + "=; Max-Age=0; path=/; SameSite=Lax";\n        document.cookie = name + "=; Max-Age=0; path=/; domain=" + location.hostname + "; SameSite=Lax";\n      }\n    });\n  }\n  function saveChoice(choice) {
     try { localStorage.setItem(key, choice); } catch (e) {}
   }
   function getChoice() {
