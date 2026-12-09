@@ -65,7 +65,7 @@ def is_verification_page(path):
     name = path.name.lower()
     return (
         name.startswith("google")
-        or re.fullmatch(r"[a-f0-9]{20,}\\.html", name) is not None
+        or re.fullmatch(r"[a-f0-9]{20,}\.html", name) is not None
     )
 
 def main():
