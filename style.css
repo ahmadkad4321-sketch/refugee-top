@@ -202,3 +202,51 @@ html[dir="ltr"] .hero h1,html[dir="ltr"] .section-heading h2,html[dir="ltr"] .ab
 .button-outline-dark{border:1px solid #b9d1ce;color:var(--navy);background:#fff}
 .button-outline-dark:hover{background:#edf7f3}
 @media(max-width:760px){.guide-actions{width:100%}.guide-actions .button{width:100%}}
+
+/* Merged from cards-3d.css to reduce one render-blocking stylesheet request. */
+/* Restrained depth effects for touch, pointer and keyboard users. */
+.quick-links{perspective:1200px}
+.topic-card{
+  position:relative;isolation:isolate;overflow:hidden;
+  transform-style:preserve-3d;
+  transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s,border-color .28s;
+}
+.topic-card:before{
+  content:"";position:absolute;z-index:-1;width:150px;height:150px;border-radius:50%;
+  inset-inline-end:-88px;top:-102px;
+  background:linear-gradient(135deg,#a8f0db88,#55c9ef33);
+  transition:transform .35s;
+}
+.topic-card:hover,.topic-card:focus-visible{
+  transform:translateY(-5px) rotateX(2deg);
+  box-shadow:0 20px 34px rgba(14,53,70,.14),0 0 0 1px #b8e4d7;
+  border-color:#b8e4d7;
+}
+.topic-card:hover:before{transform:scale(1.25) translate(-5px,5px)}
+.topic-icon{transform:translateZ(12px);transition:transform .28s}
+.topic-card:hover .topic-icon{transform:translateZ(18px) scale(1.04)}
+.article-grid{perspective:1400px}
+.article-card{
+  transform-style:preserve-3d;
+  transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s,border-color .3s;
+}
+.article-card:hover,.article-card:focus-within{
+  transform:translateY(-6px) rotateX(1deg);
+  box-shadow:0 22px 40px rgba(13,45,57,.14);
+}
+.article-art{background-size:140% 140%;transition:background-position .45s,filter .35s}
+.article-card:hover .article-art{background-position:100% 0;filter:saturate(1.08)}
+.article-art:before,.article-art:after{transition:transform .4s,opacity .3s}
+.article-card:hover .article-art:before{transform:scale(1.08)}
+.article-card:hover .article-art:after{transform:scale(1.14);opacity:.75}
+.article-body h3{transition:color .2s}
+.article-card:hover .article-body h3{color:var(--green-dark)}
+.guide-panel{transition:transform .28s,box-shadow .28s}
+.guide-panel:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(17,52,87,.13)}
+@media(hover:none){
+  .topic-card:active,.article-card:active{transform:scale(.99)}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .topic-card:hover,.article-card:hover,.guide-panel:hover{transform:none}
+}

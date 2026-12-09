@@ -47,6 +47,26 @@ class SiteIntegrityTests(unittest.TestCase):
         ]
         self.assertEqual([], missing)
 
+    def test_homepage_uses_one_stylesheet_request(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        css = (ROOT / "style.css").read_text(encoding="utf-8")
+        self.assertEqual(1, html.count('rel="stylesheet"'))
+        self.assertIn(".quick-links{perspective:1200px}", css)
+        self.assertIn(".article-card:hover,.article-card:focus-within", css)
+
+    def test_homepage_uses_lightweight_topic_illustrations(self):
+        parser = ImageParser()
+        parser.feed((ROOT / "index.html").read_text(encoding="utf-8"))
+        sources = {image.get("src") for image in parser.images}
+        for source in (
+            "images/germany-opportunity.svg",
+            "images/canada-work.svg",
+            "images/europe-jobs.svg",
+        ):
+            self.assertIn(source, sources)
+        self.assertNotIn("canada-work.jpg", sources)
+        self.assertNotIn("europe-jobs.jpg", sources)
+
     def test_404_is_noindex_and_has_required_metadata(self):
         page = (ROOT / "404.html").read_text(encoding="utf-8").lower()
         self.assertIn('name="robots" content="noindex,follow"', page)
