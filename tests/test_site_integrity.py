@@ -32,6 +32,11 @@ class SiteIntegrityTests(unittest.TestCase):
             target = ROOT / relative if relative else ROOT / "index.html"
             self.assertTrue(target.is_file(), f"Missing sitemap page: {url}")
 
+    def test_html_pages_do_not_contain_escaped_newline_text(self):
+        for page in ROOT.glob("*.html"):
+            source = page.read_text(encoding="utf-8")
+            self.assertNotIn("\\n", source, f"Literal escaped newline in {page.name}")
+
     def test_homepage_images_have_dimensions(self):
         parser = ImageParser()
         parser.feed((ROOT / "index.html").read_text(encoding="utf-8"))
