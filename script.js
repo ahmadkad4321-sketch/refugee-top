@@ -10,6 +10,10 @@ Object.assign(translations.en,{searchLabel:"Search articles",searchPlaceholder:"
 Object.assign(translations.ar,{editorialLabel:"ملاحظة تحريرية:",editorialText:"أُعدّت المقالات التالية بالاستناد إلى مصادر حكومية ورسمية. تحقّق دائماً من الشروط وتاريخ الإعلان قبل التقديم، فالمعلومات قد تتغير.",articleLanguageNote:"واجهة الصفحة متاحة بثلاث لغات، أما نصوص المقالات التفصيلية فهي بالعربية حالياً.",catGermany:"الهجرة إلى ألمانيا",catCanada:"كندا · فرص العمل",catEuropeArticle:"أوروبا · البحث عن عمل",catResettlement:"اللجوء · إعادة التوطين",cardGermanyTitle:"بطاقة الفرص الألمانية 2026: الشروط ونظام النقاط وطريقة التقديم",cardGermanyText:"تعرف إلى شروط المؤهل واللغة والتمويل، وكيفية التحقق من طريقة التقديم الرسمية.",cardCanadaTitle:"العمل في كندا من خارج البلاد: كيف تجد الوظائف المفتوحة للمرشحين الدوليين؟",cardCanadaText:"دليل Job Bank الرسمي، وكيف تميّز الإعلانات التي تقبل المتقدمين الدوليين وتتحقق من تصريح العمل.",cardEuropeTitle:"البحث عن عمل في أوروبا: دليل استخدام بوابة EURES",cardEuropeText:"خطوات البحث عن الوظائف وخدمات الإرشاد، وما يجب معرفته عن تصاريح العمل لغير الأوروبيين.",cardResettlementTitle:"إعادة التوطين للاجئين: من يختار الحالات؟ وهل يمكن تقديم طلب مباشر؟",cardResettlementText:"شرح من المفوضية حول آلية الاختيار والقرارات الرسمية والتحذير من الوسطاء والرسوم."});
 Object.assign(translations.de,{editorialLabel:"Redaktioneller Hinweis:",editorialText:"Die folgenden Beiträge basieren auf Regierungs- und offiziellen Quellen. Prüfe Bedingungen und Veröffentlichungsdatum vor einer Bewerbung; Informationen können sich ändern.",articleLanguageNote:"Die Startseite ist in drei Sprachen verfügbar. Die ausführlichen Artikeltexte sind derzeit auf Arabisch.",catGermany:"Einwanderung nach Deutschland",catCanada:"Kanada · Arbeit",catEuropeArticle:"Europa · Jobsuche",catResettlement:"Asyl · Resettlement",cardGermanyTitle:"Chancenkarte Deutschland 2026: Voraussetzungen, Punkte und Antrag",cardGermanyText:"Informationen zu Qualifikation, Sprache, Finanzierung und offiziellen Antragswegen.",cardCanadaTitle:"Arbeiten in Kanada aus dem Ausland: Stellen für internationale Bewerber finden",cardCanadaText:"Der offizielle Job-Bank-Leitfaden und Hinweise zur Arbeitserlaubnis.",cardEuropeTitle:"Jobsuche in Europa: Der EURES-Leitfaden",cardEuropeText:"Jobsuche, Beratungsangebote und Arbeitserlaubnis für Nicht-EU-Bürger.",cardResettlementTitle:"Resettlement für Flüchtlinge: Wer wählt Fälle aus und ist ein Direktantrag möglich?",cardResettlementText:"UNHCR-Informationen zum Auswahlverfahren und Warnungen vor Vermittlern und Gebühren."});
 Object.assign(translations.en,{editorialLabel:"Editorial note:",editorialText:"The articles below are based on government and official sources. Always verify requirements and publication dates before applying; information can change.",articleLanguageNote:"The homepage interface is available in three languages. Full article texts are currently in Arabic.",catGermany:"Immigration to Germany",catCanada:"Canada · Jobs",catEuropeArticle:"Europe · Job search",catResettlement:"Asylum · Resettlement",cardGermanyTitle:"Germany's Opportunity Card 2026: requirements, points and application",cardGermanyText:"Understand qualification, language and funding requirements and verify the official application route.",cardCanadaTitle:"Working in Canada from abroad: finding jobs open to international candidates",cardCanadaText:"The official Job Bank guide and how to check international eligibility and work permits.",cardEuropeTitle:"Finding work in Europe: a guide to the EURES portal",cardEuropeText:"Job-search steps, guidance services and work-permit rules for non-EU nationals.",cardResettlementTitle:"Refugee resettlement: who selects cases, and can you apply directly?",cardResettlementText:"UNHCR guidance on selection and official decisions, plus warnings about intermediaries and fees."});
+Object.assign(translations.ar,{metaTitle:"لاجئ توب | أخبار الهجرة وفرص العمل",metaDescription:"لاجئ توب: أخبار الهجرة واللجوء وفرص العمل بالعربية والألمانية والإنجليزية."});
+Object.assign(translations.de,{metaTitle:"Refugee Top | Migration, Asyl und Stellenangebote",metaDescription:"Nachrichten zu Migration, Asyl und Stellenangeboten mit klaren Informationen und Links zu offiziellen Quellen."});
+Object.assign(translations.en,{metaTitle:"Refugee Top | Immigration News & Jobs",metaDescription:"Immigration and asylum news, job opportunities, and practical guides with links to official sources."});
+
 const languageSelect=document.getElementById("language");
 const menuToggle=document.getElementById("menuToggle");
 const mainNav=document.getElementById("mainNav");
@@ -18,12 +22,21 @@ const articleCards=[...document.querySelectorAll(".article-card")];
 const searchStatus=document.getElementById("searchStatus");
 const searchEmpty=document.getElementById("searchEmpty");
 
+function updatePageMetadata(dict){
+  if(dict.metaTitle)document.title=dict.metaTitle;
+  const description=document.querySelector('meta[name="description"]');
+  const ogTitle=document.querySelector('meta[property="og:title"]');
+  const ogDescription=document.querySelector('meta[property="og:description"]');
+  if(description&&dict.metaDescription)description.content=dict.metaDescription;
+  if(ogTitle&&dict.metaTitle)ogTitle.content=dict.metaTitle;
+  if(ogDescription&&dict.metaDescription)ogDescription.content=dict.metaDescription;
+}
 function setLanguage(lang){
   const activeLang=translations[lang]?lang:"ar";
   const dict=translations[activeLang];
   document.documentElement.lang=activeLang;
   document.documentElement.dir=activeLang==="ar"?"rtl":"ltr";
-  document.title=activeLang==="ar"?"لاجئ توب | أخبار الهجرة وفرص العمل":"Refugee Top | Immigration News & Jobs";
+  updatePageMetadata(dict);
   document.querySelectorAll("[data-i18n]").forEach(el=>{
     const value=dict[el.dataset.i18n];
     if(value)el.textContent=value;

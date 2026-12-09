@@ -61,9 +61,16 @@ def local_target(value, current_file):
         target = target / "index.html"
     return target
 
+def is_verification_page(path):
+    name = path.name.lower()
+    return (
+        name.startswith("google")
+        or re.fullmatch(r"[a-f0-9]{20,}\\.html", name) is not None
+    )
+
 def main():
     errors = []
-    pages = sorted(p for p in ROOT.glob("*.html") if not p.name.startswith("google") and not re.fullmatch(r"[a-f0-9]{20,}\\.html", p.name))
+    pages = sorted(p for p in ROOT.glob("*.html") if not is_verification_page(p))
     if not pages:
         errors.append("No HTML pages found.")
 
