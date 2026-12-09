@@ -45,7 +45,7 @@ select{border:1px solid var(--line);border-radius:11px;padding:9px 13px;backgrou
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
 .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:12px;font-weight:800;font-size:13px;transition:transform .2s,background .2s,box-shadow .2s;cursor:pointer}
 .button:hover{transform:translateY(-2px)}
-.button-green{background:#148b70;color:#fff;box-shadow:0 8px 20px #061d2733}
+ .button-green{background:#08715a;color:#fff;box-shadow:0 8px 20px #061d2733}
 .button-green:hover{background:#08775f;box-shadow:0 12px 25px #061d2740}
 .button-outline{border:1px solid #ffffff70;color:#fff;background:#ffffff08}
 .button-outline:hover{background:#ffffff18}
@@ -109,7 +109,8 @@ html[dir="ltr"] .search-box input{padding:0 16px 0 48px}
 .site-footer{background:var(--navy-deep);color:#d5e1eb;padding-block:34px 20px}
 .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
 .footer-brand .brand-copy strong{color:#fff}
-.footer-brand .brand-mark{background:linear-gradient(145deg,#13866e,#2c9b80)}
+.footer-brand .brand-copy small{color:#8ce4c1}
+.footer-brand .brand-mark{background:linear-gradient(145deg,#08715a,#0b765f)}
 .footer-inner p{font-size:11px;color:#b1c3d2}
 .footer-links{display:flex;gap:20px;font-size:11px}
 .footer-links a{transition:color .2s}
