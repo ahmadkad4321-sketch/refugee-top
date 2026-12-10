@@ -66,6 +66,7 @@ class SiteIntegrityTests(unittest.TestCase):
             self.assertIn(source, sources)
         self.assertNotIn("canada-work.jpg", sources)
         self.assertNotIn("europe-jobs.jpg", sources)
+        self.assertNotIn("resettlement-support.jpg", sources)
 
     def test_404_is_noindex_and_has_required_metadata(self):
         page = (ROOT / "404.html").read_text(encoding="utf-8").lower()
