@@ -54,19 +54,22 @@ class SiteIntegrityTests(unittest.TestCase):
         self.assertIn(".quick-links{perspective:1200px}", css)
         self.assertIn(".article-card:hover,.article-card:focus-within", css)
 
-    def test_homepage_uses_lightweight_topic_illustrations(self):
+    def test_homepage_uses_photographic_article_covers(self):
         parser = ImageParser()
         parser.feed((ROOT / "index.html").read_text(encoding="utf-8"))
         sources = {image.get("src") for image in parser.images}
         for source in (
-            "images/germany-opportunity.svg",
-            "images/canada-work.svg",
-            "images/europe-jobs.svg",
+            "germany-opportunity.jpg",
+            "canada-work.jpg",
+            "europe-jobs.jpg",
+            "resettlement-support.jpg",
         ):
             self.assertIn(source, sources)
-        self.assertNotIn("canada-work.jpg", sources)
-        self.assertNotIn("europe-jobs.jpg", sources)
-        self.assertNotIn("resettlement-support.jpg", sources)
+        self.assertTrue(any("upload.wikimedia.org" in source for source in sources))
+        self.assertTrue(any("Special:FilePath" in source for source in sources))
+        self.assertNotIn("images/germany-opportunity.svg", sources)
+        self.assertNotIn("images/canada-work.svg", sources)
+        self.assertNotIn("images/europe-jobs.svg", sources)
 
     def test_404_is_noindex_and_has_required_metadata(self):
         page = (ROOT / "404.html").read_text(encoding="utf-8").lower()
