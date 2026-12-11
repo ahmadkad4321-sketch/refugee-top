@@ -1,36 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
-<title id="title">الهجرة في إسبانيا ومقترحات فوكس</title>
-<desc id="desc">رسم تحريري لعلم إسبانيا ومبنى البرلمان الإسباني ورمز حوار سياسي.</desc>
+<title id="title">Spain migration policy illustration</title>
+<desc id="desc">Editorial illustration showing the Spanish flag, parliament building and people, without embedded headline text.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102f46"/><stop offset="1" stop-color="#176a69"/></linearGradient>
- <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4ef"/></linearGradient>
- <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#061c2b" flood-opacity=".28"/></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102f46"/><stop offset="1" stop-color="#087b70"/></linearGradient>
+ <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4ef"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#061c2b" flood-opacity=".25"/></filter>
 </defs>
-<rect width="1200" height="675" fill="url(#bg)"/>
-<circle cx="1030" cy="90" r="220" fill="#ffffff" opacity=".05"/><circle cx="150" cy="620" r="260" fill="#6de0b5" opacity=".07"/>
-<g transform="translate(735 95)" filter="url(#shadow)">
- <rect x="0" y="0" width="375" height="245" rx="22" fill="url(#panel)"/>
- <rect x="0" y="0" width="375" height="72" rx="22" fill="#aa151b"/>
- <rect x="0" y="48" width="375" height="75" fill="#f1bf00"/>
- <rect x="0" y="100" width="375" height="23" fill="#aa151b"/>
- <text x="188" y="178" text-anchor="middle" fill="#102f46" font-family="Arial,sans-serif" font-size="27" font-weight="700">ESPAÑA</text>
- <text x="188" y="212" text-anchor="middle" fill="#607586" font-family="Arial,sans-serif" font-size="15">MIGRACIÓN Y POLÍTICA</text>
+<rect width="1200" height="675" rx="34" fill="url(#bg)"/>
+<circle cx="1050" cy="90" r="245" fill="#ffffff" opacity=".045"/>
+<circle cx="160" cy="620" r="300" fill="#7ce0bb" opacity=".055"/>
+<path d="M0 520 C210 440 320 650 540 565 S900 455 1200 545 V675 H0Z" fill="#063d48" opacity=".28"/>
+<!-- editorial panel, deliberately typographic-free for reliable rendering on all browsers -->
+<g filter="url(#shadow)">
+ <rect x="76" y="105" width="500" height="440" rx="30" fill="url(#card)"/>
+ <rect x="108" y="139" width="12" height="370" rx="6" fill="#13866e"/>
+ <rect x="151" y="158" width="355" height="8" rx="4" fill="#dbe9e4"/>
+ <rect x="151" y="184" width="295" height="8" rx="4" fill="#e4eeea"/>
+ <rect x="151" y="454" width="355" height="7" rx="3.5" fill="#dce8e3"/>
+ <rect x="151" y="478" width="255" height="7" rx="3.5" fill="#e4eeea"/>
 </g>
-<g transform="translate(720 390)" opacity=".92">
- <path d="M0 120 L190 20 L380 120 Z" fill="#dcebe6"/>
- <rect x="28" y="120" width="324" height="130" rx="7" fill="#eaf4ef"/>
- <rect x="57" y="150" width="27" height="100" fill="#91b8ab"/><rect x="115" y="150" width="27" height="100" fill="#91b8ab"/><rect x="173" y="150" width="27" height="100" fill="#91b8ab"/><rect x="231" y="150" width="27" height="100" fill="#91b8ab"/><rect x="289" y="150" width="27" height="100" fill="#91b8ab"/>
- <rect x="0" y="250" width="380" height="16" rx="8" fill="#b9d1c8"/>
+<!-- Spanish flag -->
+<g filter="url(#shadow)" transform="translate(690 105)">
+ <rect width="390" height="246" rx="25" fill="#f7faf8"/>
+ <clipPath id="flagClip"><rect width="390" height="246" rx="25"/></clipPath>
+ <g clip-path="url(#flagClip)">
+  <rect width="390" height="62" fill="#aa151b"/>
+  <rect y="62" width="390" height="122" fill="#f1bf00"/>
+  <rect y="184" width="390" height="62" fill="#aa151b"/>
+ </g>
+ <path d="M100 104 h28 v55 h-28z" fill="#aa151b" opacity=".8"/>
+ <path d="M94 115 h40 v7 h-40z M94 137 h40 v7 h-40z" fill="#f1bf00"/>
 </g>
-<g transform="translate(80 95)">
- <rect x="0" y="0" width="560" height="410" rx="26" fill="#ffffff" opacity=".97" filter="url(#shadow)"/>
- <rect x="34" y="34" width="10" height="342" rx="5" fill="#13866e"/>
- <text x="510" y="105" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#08715a" font-family="Tahoma,Arial,sans-serif" font-size="34" font-weight="700">إسبانيا</text>
- <text x="510" y="184" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#102f46" font-family="Tahoma,Arial,sans-serif" font-size="47" font-weight="800">مقترحات فوكس</text>
- <text x="510" y="250" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#102f46" font-family="Tahoma,Arial,sans-serif" font-size="33" font-weight="700">تشديد سياسة الهجرة</text>
- <text x="510" y="310" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#385364" font-family="Tahoma,Arial,sans-serif" font-size="25">ما الذي قد يتغير للمهاجرين؟</text>
- <rect x="64" y="342" width="430" height="4" rx="2" fill="#dce7e9"/>
- <text x="510" y="382" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#08715a" font-family="Tahoma,Arial,sans-serif" font-size="22" font-weight="700">لاجئ توب | REFUGEE TOP</text>
+<!-- Parliament building -->
+<g transform="translate(690 390)">
+ <path d="M0 112 L205 0 L410 112Z" fill="#e8f4ef"/>
+ <rect x="26" y="112" width="358" height="150" rx="7" fill="#d9ebe4"/>
+ <rect x="51" y="139" width="35" height="123" rx="5" fill="#83b5a7"/>
+ <rect x="119" y="139" width="35" height="123" rx="5" fill="#83b5a7"/>
+ <rect x="187" y="139" width="35" height="123" rx="5" fill="#83b5a7"/>
+ <rect x="255" y="139" width="35" height="123" rx="5" fill="#83b5a7"/>
+ <rect x="323" y="139" width="35" height="123" rx="5" fill="#83b5a7"/>
+ <rect x="0" y="260" width="410" height="18" rx="9" fill="#b9d1c8"/>
 </g>
-<text x="1140" y="630" text-anchor="end" fill="#ffffff" opacity=".82" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">REFUGEE TOP</text>
+<!-- abstract people silhouettes -->
+<g transform="translate(520 445)" opacity=".92">
+ <circle cx="0" cy="0" r="28" fill="#f1bf78"/><path d="M-42 122 Q-38 35 0 35 Q38 35 42 122Z" fill="#dcebe6"/>
+ <circle cx="100" cy="12" r="24" fill="#d49b72"/><path d="M65 122 Q67 48 100 48 Q133 48 135 122Z" fill="#6fc0a7"/>
+ <circle cx="190" cy="2" r="27" fill="#c88762"/><path d="M150 122 Q152 38 190 38 Q228 38 230 122Z" fill="#f0c65c"/>
+</g>
+<path d="M70 603 H1130" stroke="#ffffff" stroke-opacity=".22" stroke-width="2"/>
 </svg>
