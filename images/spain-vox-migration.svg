@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">الهجرة في إسبانيا ومقترحات فوكس</title>
+<desc id="desc">رسم تحريري لعلم إسبانيا ومبنى البرلمان الإسباني ورمز حوار سياسي.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102f46"/><stop offset="1" stop-color="#176a69"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4ef"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#061c2b" flood-opacity=".28"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="1030" cy="90" r="220" fill="#ffffff" opacity=".05"/><circle cx="150" cy="620" r="260" fill="#6de0b5" opacity=".07"/>
+<g transform="translate(735 95)" filter="url(#shadow)">
+ <rect x="0" y="0" width="375" height="245" rx="22" fill="url(#panel)"/>
+ <rect x="0" y="0" width="375" height="72" rx="22" fill="#aa151b"/>
+ <rect x="0" y="48" width="375" height="75" fill="#f1bf00"/>
+ <rect x="0" y="100" width="375" height="23" fill="#aa151b"/>
+ <text x="188" y="178" text-anchor="middle" fill="#102f46" font-family="Arial,sans-serif" font-size="27" font-weight="700">ESPAÑA</text>
+ <text x="188" y="212" text-anchor="middle" fill="#607586" font-family="Arial,sans-serif" font-size="15">MIGRACIÓN Y POLÍTICA</text>
+</g>
+<g transform="translate(720 390)" opacity=".92">
+ <path d="M0 120 L190 20 L380 120 Z" fill="#dcebe6"/>
+ <rect x="28" y="120" width="324" height="130" rx="7" fill="#eaf4ef"/>
+ <rect x="57" y="150" width="27" height="100" fill="#91b8ab"/><rect x="115" y="150" width="27" height="100" fill="#91b8ab"/><rect x="173" y="150" width="27" height="100" fill="#91b8ab"/><rect x="231" y="150" width="27" height="100" fill="#91b8ab"/><rect x="289" y="150" width="27" height="100" fill="#91b8ab"/>
+ <rect x="0" y="250" width="380" height="16" rx="8" fill="#b9d1c8"/>
+</g>
+<g transform="translate(80 95)">
+ <rect x="0" y="0" width="560" height="410" rx="26" fill="#ffffff" opacity=".97" filter="url(#shadow)"/>
+ <rect x="34" y="34" width="10" height="342" rx="5" fill="#13866e"/>
+ <text x="510" y="105" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#08715a" font-family="Tahoma,Arial,sans-serif" font-size="34" font-weight="700">إسبانيا</text>
+ <text x="510" y="184" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#102f46" font-family="Tahoma,Arial,sans-serif" font-size="47" font-weight="800">مقترحات فوكس</text>
+ <text x="510" y="250" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#102f46" font-family="Tahoma,Arial,sans-serif" font-size="33" font-weight="700">تشديد سياسة الهجرة</text>
+ <text x="510" y="310" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#385364" font-family="Tahoma,Arial,sans-serif" font-size="25">ما الذي قد يتغير للمهاجرين؟</text>
+ <rect x="64" y="342" width="430" height="4" rx="2" fill="#dce7e9"/>
+ <text x="510" y="382" text-anchor="end" direction="rtl" unicode-bidi="plaintext" fill="#08715a" font-family="Tahoma,Arial,sans-serif" font-size="22" font-weight="700">لاجئ توب | REFUGEE TOP</text>
+</g>
+<text x="1140" y="630" text-anchor="end" fill="#ffffff" opacity=".82" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">REFUGEE TOP</text>
+</svg>
