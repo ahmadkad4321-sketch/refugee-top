@@ -22,36 +22,36 @@
 <header class="site-header">
   <div class="topbar container">
     <a class="brand" href="index.html"><span class="brand-mark">RT</span><span class="brand-copy"><strong>لاجئ توب</strong><small>REFUGEE TOP</small></span></a>
-    <nav class="legal-nav" aria-label="التنقل"><a href="index.html">الرئيسية</a><a href="privacy.html">الخصوصية</a><a href="editorial-policy.html">سياسة التحرير</a></nav>
+    <div class="header-actions"><label class="visually-hidden" for="rt-language">Language</label><select id="rt-language" aria-label="Language"><option value="ar">العربية</option><option value="de">Deutsch</option><option value="en">English</option></select><nav class="legal-nav" aria-label="التنقل"><a href="index.html" data-i18n="home">الرئيسية</a><a href="privacy.html" data-i18n="privacy">الخصوصية</a><a href="editorial-policy.html" data-i18n="editorial">سياسة التحرير</a></nav></div>
   </div>
 </header>
 <main id="assistant-main" class="container rt-assistant-page">
-  <a class="back-link" href="index.html">← العودة إلى لاجئ توب</a>
+  <a class="back-link" href="index.html" data-i18n="back">← العودة إلى لاجئ توب</a>
   <section class="rt-assistant-intro">
     <span class="eyebrow">Refugee Top AI</span>
-    <h1>المساعد الذكي من لاجئ توب</h1>
-    <p>اسأل عن اللجوء والحماية الدولية وإعادة التوطين والإقامة والعمل والهجرة القانونية في دول العالم. يساعدك المساعد على فهم المعلومات العامة والوصول إلى الجهات الرسمية، ولا يمثل جهة حكومية أو يقدم استشارة قانونية.</p>
-    <div class="rt-assistant-notice" role="note"><strong>حماية خصوصيتك أولاً:</strong> لا تكتب اسمك الكامل أو رقم ملف المفوضية أو جواز السفر أو العنوان أو أي بيانات صحية حساسة. يُرسل السؤال إلى مزود الذكاء الاصطناعي لمعالجته. لا تُحفظ المحادثات على خوادم لاجئ توب في هذه النسخة التجريبية. راجع <a href="privacy.html">سياسة الخصوصية</a>.</div>
+    <h1 data-i18n="title">المساعد الذكي من لاجئ توب</h1>
+    <p data-i18n="intro">اسأل عن اللجوء والحماية الدولية وإعادة التوطين والإقامة والعمل والهجرة القانونية في دول العالم. يساعدك المساعد على فهم المعلومات العامة والوصول إلى الجهات الرسمية، ولا يمثل جهة حكومية أو يقدم استشارة قانونية.</p>
+    <div class="rt-assistant-notice" role="note"><strong data-i18n="privacyTitle">حماية خصوصيتك أولاً:</strong> <span data-i18n="privacyText">لا تكتب اسمك الكامل أو رقم ملف المفوضية أو جواز السفر أو العنوان أو أي بيانات صحية حساسة. يُرسل السؤال إلى مزود الذكاء الاصطناعي لمعالجته. لا تُحفظ المحادثات على خوادم لاجئ توب في هذه النسخة التجريبية. راجع</span> <a href="privacy.html" data-i18n="privacyLink">سياسة الخصوصية</a>.</div>
   </section>
-  <section class="rt-chat-shell" aria-label="محادثة المساعد">
+  <section class="rt-chat-shell" aria-label="محادثة المساعد" data-i18n-aria="chatLabel">
     <div class="rt-chat-heading">
-      <div><span class="rt-online-dot" aria-hidden="true"></span><strong>مستشار المعلومات – لاجئ توب</strong><small>نسخة تجريبية · إجابات إرشادية مع مصادر عند توفرها</small></div>
-      <button id="rt-clear-chat" class="rt-clear-button" type="button">مسح المحادثة</button>
+      <div><span class="rt-online-dot" aria-hidden="true"></span><strong data-i18n="chatTitle">مستشار المعلومات – لاجئ توب</strong><small data-i18n="chatSub">نسخة تجريبية · إجابات إرشادية مع مصادر عند توفرها</small></div>
+      <button id="rt-clear-chat" class="rt-clear-button" type="button" data-i18n="clear">مسح المحادثة</button>
     </div>
     <div id="rt-chat-log" class="rt-chat-log" role="log" aria-live="polite" aria-relevant="additions">
-      <article class="rt-message rt-assistant-message"><strong>مرحباً بك!</strong><p>اكتب سؤالك مع تحديد الدولة والموضوع. مثال: ما شروط لمّ الشمل في ألمانيا لحامل إقامة الحماية؟</p><p class="rt-message-note">للحصول على إجابة أدق، اذكر الدولة ونوع الإجراء والسنة، من دون مشاركة معلومات تعريفية شخصية.</p></article>
+      <article class="rt-message rt-assistant-message"><strong data-i18n="welcome">مرحباً بك!</strong><p data-i18n="welcomeText">اكتب سؤالك مع تحديد الدولة والموضوع. مثال: ما شروط لمّ الشمل في ألمانيا لحامل إقامة الحماية؟</p><p class="rt-message-note" data-i18n="welcomeNote">للحصول على إجابة أدق، اذكر الدولة ونوع الإجراء والسنة، من دون مشاركة معلومات تعريفية شخصية.</p></article>
     </div>
     <form id="rt-chat-form" class="rt-chat-form">
-      <label class="visually-hidden" for="rt-question">اكتب سؤالك</label>
-      <textarea id="rt-question" name="question" rows="3" maxlength="4000" placeholder="اكتب سؤالك هنا… (حتى 4000 حرف)" required></textarea>
+      <label class="visually-hidden" for="rt-question" data-i18n="questionLabel">اكتب سؤالك</label>
+      <textarea id="rt-question" name="question" rows="3" maxlength="4000" placeholder="اكتب سؤالك هنا… (حتى 4000 حرف)" data-i18n-placeholder="placeholder" required></textarea>
       <div class="rt-chat-controls">
-        <label class="rt-acknowledge"><input id="rt-privacy-ack" type="checkbox" required> أفهم أن سؤالي سيُرسل إلى مزود الذكاء الاصطناعي لمعالجته، ولن أدرج بيانات شخصية حساسة.</label>
-        <button id="rt-send" class="button button-green" type="submit">إرسال السؤال</button>
+        <label class="rt-acknowledge"><input id="rt-privacy-ack" type="checkbox" required> <span data-i18n="ack">أفهم أن سؤالي سيُرسل إلى مزود الذكاء الاصطناعي لمعالجته، ولن أدرج بيانات شخصية حساسة.</span></label>
+        <button id="rt-send" class="button button-green" type="submit" data-i18n="send">إرسال السؤال</button>
       </div>
       <p id="rt-chat-status" class="rt-chat-status" role="status" aria-live="polite"></p>
     </form>
   </section>
-  <p class="rt-assistant-disclaimer">المعلومات عامة وقد لا تعكس آخر تغيير قانوني في كل دولة. تحقق دائماً من المصدر الرسمي قبل اتخاذ قرار أو تقديم طلب. في الحالات العاجلة أو المواعيد القانونية القريبة، تواصل مع الجهة المختصة أو مستشار مؤهل.</p>
+  <p class="rt-assistant-disclaimer" data-i18n="disclaimer">المعلومات عامة وقد لا تعكس آخر تغيير قانوني في كل دولة. تحقق دائماً من المصدر الرسمي قبل اتخاذ قرار أو تقديم طلب. في الحالات العاجلة أو المواعيد القانونية القريبة، تواصل مع الجهة المختصة أو مستشار مؤهل.</p>
 </main>
 <footer class="site-footer"><div class="container footer-inner">
   <a class="brand footer-brand" href="index.html"><span class="brand-mark">RT</span><span class="brand-copy"><strong>لاجئ توب</strong><small>REFUGEE TOP</small></span></a>
