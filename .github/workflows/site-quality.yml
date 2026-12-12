@@ -29,3 +29,5 @@ jobs:
         run: |
           node --check analytics-consent.js
           node --check script.js
+          node --check assistant.js
+          node --check worker/src/index.js

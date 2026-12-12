@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Initial source directory for the Refugee Top AI assistant. This is a source index, not a complete legal knowledge base.",
+  "lastReviewed": "2026-12-12",
+  "sources": [
+    {
+      "id": "unhcr-global",
+      "name": "UNHCR",
+      "scope": "Global",
+      "topics": ["refugee-protection", "registration", "resettlement", "asylum"],
+      "url": "https://www.unhcr.org/",
+      "priority": "primary"
+    },
+    {
+      "id": "unhcr-help",
+      "name": "UNHCR HELP",
+      "scope": "Country-specific",
+      "topics": ["country-procedures", "contact", "assistance", "protection"],
+      "url": "https://help.unhcr.org/",
+      "priority": "primary"
+    },
+    {
+      "id": "iom",
+      "name": "International Organization for Migration",
+      "scope": "Global",
+      "topics": ["migration", "assisted-voluntary-return", "migrant-support"],
+      "url": "https://www.iom.int/",
+      "priority": "primary"
+    },
+    {
+      "id": "eu-immigration",
+      "name": "European Commission - Migration and Home Affairs",
+      "scope": "European Union",
+      "topics": ["eu-migration", "asylum", "residence", "integration"],
+      "url": "https://home-affairs.ec.europa.eu/",
+      "priority": "primary"
+    },
+    {
+      "id": "eu-immigration-portal",
+      "name": "EU Immigration Portal",
+      "scope": "European Union",
+      "topics": ["immigration", "work", "study", "family"],
+      "url": "https://immigration-portal.ec.europa.eu/",
+      "priority": "primary"
+    },
+    {
+      "id": "germany-bamf",
+      "name": "German Federal Office for Migration and Refugees",
+      "scope": "Germany",
+      "topics": ["asylum", "integration", "migration"],
+      "url": "https://www.bamf.de/",
+      "priority": "primary"
+    },
+    {
+      "id": "germany-make-it",
+      "name": "Make it in Germany",
+      "scope": "Germany",
+      "topics": ["work", "skilled-immigration", "visa"],
+      "url": "https://www.make-it-in-germany.com/",
+      "priority": "primary"
+    },
+    {
+      "id": "canada-ircc",
+      "name": "Immigration, Refugees and Citizenship Canada",
+      "scope": "Canada",
+      "topics": ["immigration", "refugees", "citizenship", "work-permits"],
+      "url": "https://www.canada.ca/en/immigration-refugees-citizenship.html",
+      "priority": "primary"
+    },
+    {
+      "id": "usa-uscis",
+      "name": "U.S. Citizenship and Immigration Services",
+      "scope": "United States",
+      "topics": ["immigration", "asylum", "refugees", "work-authorization"],
+      "url": "https://www.uscis.gov/",
+      "priority": "primary"
+    },
+    {
+      "id": "uk-gov-visas",
+      "name": "UK Government - Visas and Immigration",
+      "scope": "United Kingdom",
+      "topics": ["visas", "immigration", "asylum"],
+      "url": "https://www.gov.uk/browse/visas-immigration",
+      "priority": "primary"
+    }
+  ]
+}

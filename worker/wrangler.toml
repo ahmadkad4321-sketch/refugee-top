@@ -1,0 +1,24 @@
+name = "refugee-top-ai"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+# Exact public GitHub Pages origin. Keep this in sync with the deployed site.
+ALLOWED_ORIGINS = "https://ahmadkad4321-sketch.github.io"
+# Confirm model availability and account billing before enabling live traffic.
+OPENAI_MODEL = "gpt-6.3-astra"
+
+# Cloudflare Rate Limiting binding.
+# namespace_id is an account-unique positive integer chosen by the owner.
+# Verify this ID is not already used by another Worker in the same account.
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "12122026"
+
+[ratelimits.simple]
+limit = 12
+period = 60
+
+# Set OPENAI_API_KEY as a Worker secret in Cloudflare.
+# Never add API keys to this file, GitHub, browser JavaScript, or commit history.
