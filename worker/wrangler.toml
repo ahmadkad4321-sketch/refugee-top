@@ -7,7 +7,7 @@ workers_dev = true
 # Replace with the exact production site origin before deployment.
 ALLOWED_ORIGINS = "https://ahmadkad4321-sketch.github.io"
 # Choose a currently available Responses API model in the provider dashboard.
-OPENAI_MODEL = "REPLACE_WITH_SUPPORTED_MODEL_ID"
+OPENAI_MODEL = "gpt-6.2-astra"
 
 # Create a Rate Limiting namespace in Cloudflare and replace the namespace ID.
 [[unsafe.bindings]]
