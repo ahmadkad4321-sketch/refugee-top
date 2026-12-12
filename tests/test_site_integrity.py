@@ -77,7 +77,7 @@ class SiteIntegrityTests(unittest.TestCase):
         for page in ROOT.glob("*.html"):
             source = page.read_text(encoding="utf-8")
             match = re.search(
-                r'<script type="application/ld\\+json">([\\s\\S]*?)</script>',
+                r'<script type="application/ld\+json">([\s\S]*?)</script>',
                 source,
                 re.IGNORECASE,
             )
@@ -88,7 +88,7 @@ class SiteIntegrityTests(unittest.TestCase):
                 continue
 
             og_match = re.search(
-                r'<meta\\s+property="og:image"\\s+content="([^"]+)"',
+                r'<meta\s+property="og:image"\s+content="([^"]+)"',
                 source,
                 re.IGNORECASE,
             )
