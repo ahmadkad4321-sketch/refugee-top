@@ -4,17 +4,21 @@ compatibility_date = "2026-12-01"
 workers_dev = true
 
 [vars]
-# Replace with the exact production site origin before deployment.
+# Exact public GitHub Pages origin. Keep this in sync with the deployed site.
 ALLOWED_ORIGINS = "https://ahmadkad4321-sketch.github.io"
-# Choose a currently available Responses API model in the provider dashboard.
+# Confirm model availability and account billing before enabling live traffic.
 OPENAI_MODEL = "gpt-6.3-astra"
 
-# Create a Rate Limiting namespace in Cloudflare and replace the namespace ID.
-[[unsafe.bindings]]
+# Cloudflare Rate Limiting binding.
+# namespace_id is an account-unique positive integer chosen by the owner.
+# Verify this ID is not already used by another Worker in the same account.
+[[ratelimits]]
 name = "RATE_LIMITER"
-type = "ratelimit"
-namespace_id = "REPLACE_WITH_RATE_LIMIT_NAMESPACE_ID"
-simple = { limit = 12, period = 60 }
+namespace_id = "12122026"
 
-# Set the API key with: npx wrangler secret put OPENAI_API_KEY
+[ratelimits.simple]
+limit = 12
+period = 60
+
+# Set OPENAI_API_KEY as a Worker secret in Cloudflare.
 # Never add API keys to this file, GitHub, browser JavaScript, or commit history.
