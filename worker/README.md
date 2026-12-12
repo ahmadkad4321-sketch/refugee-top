@@ -1,9 +1,9 @@
 # Refugee Top AI – API Worker
 
-This worker is a private backend for the static GitHub Pages site. It is not deployed by GitHub Pages.
+This Worker is the backend for the static GitHub Pages site. GitHub Pages does not run this backend.
 
 ## Current MVP behavior
-- Accepts one question per request; it does not persist conversation history.
+- Accepts one question per request; conversation history is not persisted.
 - Uses the OpenAI Responses API with web search.
 - Sends `store: false` to avoid Responses API application-state storage.
 - Returns answer text and URL citations when provided by the API.
@@ -11,22 +11,22 @@ This worker is a private backend for the static GitHub Pages site. It is not dep
 - Does not accept attachments, account identifiers, or user profile fields.
 
 ## Required setup (manual account access required)
-1. Create a Cloudflare Worker named `refugee-top-ai`.
-2. Create a Rate Limiting namespace; replace the placeholder namespace ID in `wrangler.toml`.
-3. Set `ALLOWED_ORIGINS` to the exact production origin.
-4. Choose a production Responses API model and set `OPENAI_MODEL`.
-5. Add the API key as a Cloudflare secret:
-   `npx wrangler secret put OPENAI_API_KEY`
-6. Deploy with Wrangler from this directory.
-7. Test OPTIONS and POST from the approved site origin, and verify blocked origins receive 403.
-8. Set the Worker URL in `assistant.js` only after the endpoint is deployed and tested.
+1. Connect the GitHub repository to a Cloudflare Worker project and select the intended development branch before the first deployment.
+2. Set the Worker project root directory to `worker`, so Wrangler reads this directory's `wrangler.toml` and resolves `src/index.js`.
+3. In `wrangler.toml`, confirm `ALLOWED_ORIGINS` is the exact production site origin.
+4. The Rate Limiting binding uses the modern `[[ratelimits]]` Wrangler configuration. Its `namespace_id` is a positive integer chosen by the account owner and must be unique within that Cloudflare account. The current value `12122026` is a proposed identifier; verify it is not already used by another Worker before deployment. The limit is approximate and is applied separately in each Cloudflare location.
+5. Confirm that `OPENAI_MODEL` is available to the API project and review billing and spending controls.
+6. Add `OPENAI_API_KEY` as a Cloudflare Worker secret. Never put it in GitHub or browser JavaScript. With Wrangler, run `npx wrangler secret put OPENAI_API_KEY` from this directory; alternatively use the Worker's Secrets dashboard.
+7. Deploy only after the branch, root directory, rate-limit identifier, model, secret, and cost controls have been checked.
+8. Test OPTIONS and POST from the approved site origin, and verify blocked origins receive 403.
+9. Set the Worker URL in `assistant.js` only after the endpoint is deployed and tested.
 
 ## Privacy and retention
-- The worker does not write prompts or answers to a database, KV, analytics, or console logs.
-- The API request sets `store: false`. OpenAI's API abuse-monitoring retention is a separate provider control and may be up to 30 days by default. Zero Data Retention requires provider approval and eligibility; do not promise it unless the account is approved and configured.
+- The Worker does not write prompts or answers to a database, KV, analytics, or console logs.
+- The API request sets `store: false`. OpenAI API abuse-monitoring retention is a separate provider control and may be up to 30 days by default. Zero Data Retention requires provider approval and eligibility; do not promise it unless the account is approved and configured.
 - The current web UI discloses transmission to the AI provider and says Refugee Top does not persist chat in this MVP.
-- The user's requested opt-in conversation saving is NOT implemented yet. Do not enable storage until a retention period, deletion workflow, lawful basis, database region, and updated privacy notice are approved and tested.
-- The public frontend must not contain the API key.
+- Opt-in conversation saving is NOT implemented. Do not enable storage until a retention period, deletion workflow, lawful basis, database region, and updated privacy notice are approved and tested.
+- The public frontend must never contain the API key.
 
-## Deployment blocker
-A Cloudflare account, Worker deployment permissions, Rate Limiting namespace ID, API key, selected model, and final cost limits are needed. Do not deploy until these are configured.
+## Deployment blockers
+Do not deploy until the account owner has verified the rate-limit namespace identifier, configured the OpenAI secret, confirmed model access and billing limits, and checked the selected Git branch and Worker root directory.
