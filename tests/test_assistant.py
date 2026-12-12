@@ -11,6 +11,11 @@ class AssistantFoundationTests(unittest.TestCase):
         self.assertIn("لا تُحفظ المحادثات", page)
         self.assertIn('href="privacy.html"', page)
         self.assertIn('src="analytics-consent.js"', page)
+        self.assertIn('id="rt-language"', page)
+        script = (ROOT / "assistant.js").read_text(encoding="utf-8")
+        self.assertIn("Deutsch", page)
+        self.assertIn("English", page)
+        self.assertIn("currentLanguage", script)
 
     def test_browser_api_url_is_unconfigured_by_default(self):
         script = (ROOT / "assistant.js").read_text(encoding="utf-8")
