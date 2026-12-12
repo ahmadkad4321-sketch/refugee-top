@@ -1,3 +1,5 @@
+import json
+import re
 import unittest
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
@@ -70,6 +72,52 @@ class SiteIntegrityTests(unittest.TestCase):
         self.assertNotIn("images/germany-opportunity.svg", sources)
         self.assertNotIn("images/canada-work.svg", sources)
         self.assertNotIn("images/europe-jobs.svg", sources)
+
+    def test_article_social_images_are_valid_and_match_structured_data(self):
+        for page in ROOT.glob("*.html"):
+            source = page.read_text(encoding="utf-8")
+            match = re.search(
+                r'<script type="application/ld\+json">([\s\S]*?)</script>',
+                source,
+                re.IGNORECASE,
+            )
+            if not match:
+                continue
+            schema = json.loads(match.group(1))
+            if schema.get("@type") not in ("Article", "NewsArticle"):
+                continue
+
+            og_match = re.search(
+                r'<meta\s+property="og:image"\s+content="([^"]+)"',
+                source,
+                re.IGNORECASE,
+            )
+            self.assertIsNotNone(og_match, f"{page.name}: missing Open Graph image.")
+            og_image = og_match.group(1)
+            self.assertTrue(og_image.startswith(("https://", "http://")), page.name)
+            self.assertNotIn(SITE + "https://", og_image, page.name)
+
+            schema_images = schema.get("image")
+            self.assertTrue(schema_images, f"{page.name}: missing structured-data image.")
+            if isinstance(schema_images, str):
+                schema_images = [schema_images]
+            for image in schema_images:
+                self.assertTrue(image.startswith(("https://", "http://")), page.name)
+                self.assertNotIn(SITE + "https://", image, page.name)
+
+    def test_homepage_article_cards_have_arabic_fallback_text(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        for key in (
+            "cardGermanyTitle",
+            "cardCanadaTitle",
+            "cardEuropeTitle",
+            "cardResettlementTitle",
+        ):
+            self.assertRegex(
+                html,
+                rf'data-i18n="{key}">[^<]+</h3>',
+                f"Homepage card {key} must have fallback text when JavaScript is unavailable.",
+            )
 
     def test_404_is_noindex_and_has_required_metadata(self):
         page = (ROOT / "404.html").read_text(encoding="utf-8").lower()
