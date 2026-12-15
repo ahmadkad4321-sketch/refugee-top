@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">نداء الأمم المتحدة الإنساني 2027 لسوريا والسوريين</title>
+<desc id="desc">رسم أصلي ثلاثي الأبعاد يعرض 5.6 مليار دولار موزعة بين الاستجابة داخل سوريا وخطة صمود اللاجئين والعودة</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06283d"/><stop offset=".55" stop-color="#0b4f6c"/><stop offset="1" stop-color="#0e7c61"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dff3ec"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd97a"/><stop offset="1" stop-color="#f2a93b"/></linearGradient>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#02141f" flood-opacity=".45"/></filter>
+<filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#02141f" flood-opacity=".35"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="1050" cy="70" r="190" fill="#ffffff" opacity=".08"/><circle cx="90" cy="620" r="230" fill="#7ee2c0" opacity=".12"/>
+<g opacity=".5" stroke="#bfe9ff" stroke-width="2"><path d="M0 560 C260 500 420 610 680 545 S1030 470 1200 525" fill="none"/><path d="M0 600 C300 545 520 645 820 580 S1080 520 1200 565" fill="none"/></g>
+<!-- floating main panel -->
+<g filter="url(#shadow)">
+<path d="M640 92 L1110 58 L1110 470 L640 512 Z" fill="#083349" opacity=".55"/>
+<rect x="618" y="70" width="492" height="428" rx="34" fill="url(#card)"/>
+</g>
+<text x="864" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#0b4f6c">نداء الأمم المتحدة 2027</text>
+<text x="864" y="258" text-anchor="middle" font-family="Arial, sans-serif" font-size="104" font-weight="900" fill="#06283d">5.6</text>
+<text x="864" y="322" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="800" fill="#0e7c61">مليار دولار لسوريا والسوريين</text>
+<g font-family="Arial, sans-serif" font-weight="800">
+<rect x="650" y="356" width="200" height="104" rx="20" fill="#0b4f6c"/>
+<text x="750" y="402" text-anchor="middle" font-size="40" fill="#fff">2.9 مليار</text>
+<text x="750" y="438" text-anchor="middle" font-size="23" fill="#cdeefb">داخل سوريا</text>
+<rect x="878" y="356" width="200" height="104" rx="20" fill="#0e7c61"/>
+<text x="978" y="402" text-anchor="middle" font-size="40" fill="#fff">2.7 مليار</text>
+<text x="978" y="438" text-anchor="middle" font-size="23" fill="#d9f7ec">لاجئون وعودة</text>
+</g>
+<!-- isometric aid boxes and houses -->
+<g filter="url(#soft)">
+<path d="M150 430 L330 380 L510 430 L330 485 Z" fill="#f7c65c"/>
+<path d="M150 430 L330 485 L330 585 L150 528 Z" fill="#d98e2b"/>
+<path d="M510 430 L330 485 L330 585 L510 528 Z" fill="#f2a93b"/>
+<path d="M240 405 L420 455 M420 405 L240 455" stroke="#fff3d6" stroke-width="16"/>
+<path d="M330 380 L330 485" stroke="#fff3d6" stroke-width="14"/>
+</g>
+<g filter="url(#soft)">
+<path d="M105 330 L215 250 L325 330 Z" fill="#ffffff"/>
+<rect x="135" y="325" width="160" height="105" rx="8" fill="#dff3ec"/>
+<rect x="192" y="365" width="46" height="65" rx="6" fill="#0b4f6c"/>
+<path d="M350 345 L445 275 L540 345 Z" fill="#bfe9ff"/>
+<rect x="375" y="340" width="140" height="92" rx="8" fill="#ffffff"/>
+<rect x="425" y="375" width="40" height="57" rx="6" fill="#0e7c61"/>
+</g>
+<!-- heart -->
+<g filter="url(#soft)"><path d="M330 205 c-34-52-118-28-118 30 0 48 62 78 118 118 56-40 118-70 118-118 0-58-84-82-118-30z" fill="url(#gold)"/></g>
+<text x="92" y="120" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff">لاجئ توب · REFUGEE TOP</text>
+<text x="92" y="168" font-family="Arial, sans-serif" font-size="25" fill="#cdeefb">طلب تمويل.. لا وعد بمساعدة مضمونة</text>
+</svg>
