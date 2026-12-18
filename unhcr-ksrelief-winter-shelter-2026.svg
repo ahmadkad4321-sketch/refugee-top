@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-label="رسم توضيحي أصلي لعائلة سورية عائدة أمام منزل حجري مضاء في الشتاء">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2440"/><stop offset=".6" stop-color="#17456b"/><stop offset="1" stop-color="#2b6a8f"/></linearGradient>
+<linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfeaf2"/><stop offset="1" stop-color="#9fb8cc"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a876"/><stop offset="1" stop-color="#8a6b42"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd76a" stop-opacity=".95"/><stop offset="1" stop-color="#ffd76a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1330" cy="130" r="52" fill="#f4ecd8"/><circle cx="1312" cy="118" r="46" fill="#0f2c4c" opacity=".35"/>
+<g fill="#ffffff" opacity=".85"><circle cx="140" cy="90" r="4"/><circle cx="330" cy="160" r="3"/><circle cx="560" cy="80" r="4"/><circle cx="760" cy="140" r="3"/><circle cx="980" cy="70" r="4"/><circle cx="1150" cy="190" r="3"/><circle cx="240" cy="260" r="3"/><circle cx="660" cy="240" r="3"/><circle cx="1060" cy="300" r="4"/><circle cx="1450" cy="280" r="3"/></g>
+<path d="M0 560 L260 430 L520 540 L820 420 L1120 540 L1600 440 L1600 900 L0 900 Z" fill="#33506e" opacity=".8"/>
+<path d="M0 660 Q400 590 800 650 T1600 640 L1600 900 L0 900 Z" fill="url(#snow)"/>
+<g>
+<rect x="880" y="330" width="470" height="360" rx="14" fill="url(#wall)"/>
+<path d="M850 340 L1115 210 L1380 340 Z" fill="#5d4630"/>
+<path d="M850 340 L1115 210 L1380 340 L1340 340 L1115 238 L890 340 Z" fill="#eef4f9"/>
+<rect x="1060" y="500" width="110" height="190" rx="8" fill="#4a3421"/>
+<circle cx="1115" cy="560" r="130" fill="url(#glow)"/>
+<rect x="950" y="410" width="90" height="90" rx="8" fill="#ffd76a"/><rect x="1190" y="410" width="90" height="90" rx="8" fill="#ffca4f"/>
+<path d="M995 410 V500 M950 455 H1040 M1235 410 V500 M1190 455 H1280" stroke="#6b4e2e" stroke-width="7"/>
+<g stroke="#7a5c38" stroke-width="4" opacity=".55"><path d="M880 420 H1350 M880 500 H1350 M880 580 H1350 M880 650 H1350"/></g>
+</g>
+<g opacity=".9">
+<rect x="120" y="470" width="240" height="200" rx="10" fill="#6e5840"/>
+<path d="M100 478 L240 392 L380 478 Z" fill="#463322"/>
+<rect x="205" y="560" width="70" height="110" fill="#38281a"/>
+<rect x="150" y="510" width="52" height="52" fill="#ffca4f" opacity=".9"/>
+</g>
+<g>
+<rect x="1240" y="700" width="180" height="42" rx="18" fill="#b03a3a"/>
+<rect x="1252" y="742" width="168" height="40" rx="18" fill="#2e7d6b"/>
+<rect x="1244" y="782" width="176" height="40" rx="18" fill="#31598c"/>
+<rect x="1430" y="724" width="110" height="98" rx="8" fill="#a67c4e"/>
+<path d="M1430 760 H1540 M1485 724 V822" stroke="#7a5a34" stroke-width="6"/>
+</g>
+<g>
+<circle cx="560" cy="560" r="34" fill="#2c2c34"/><path d="M520 600 Q560 578 600 600 L612 760 L508 760 Z" fill="#243b57"/>
+<circle cx="668" cy="572" r="32" fill="#e8d9b8"/><path d="M628 606 Q668 584 708 606 L722 760 L614 760 Z" fill="#7a5a78"/>
+<circle cx="616" cy="640" r="22" fill="#33333c"/><path d="M590 664 Q616 650 642 664 L648 760 L584 760 Z" fill="#b03a3a"/>
+<ellipse cx="616" cy="772" rx="150" ry="16" fill="#7d99b2" opacity=".6"/>
+</g>
+<path d="M0 900 L0 820 Q800 760 1600 830 L1600 900 Z" fill="#0a1c30" opacity=".28"/>
+<text x="800" y="858" text-anchor="middle" font-family="sans-serif" font-size="44" font-weight="bold" fill="#ffffff">987 منزلاً · 10,768 حقيبة شتوية</text>
+</svg>
